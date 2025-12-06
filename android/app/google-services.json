@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "221853961952",
+    "project_id": "mandi-trader-app",
+    "storage_bucket": "mandi-trader-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221853961952:android:4e84482759d24688cf4a85",
+        "android_client_info": {
+          "package_name": "com.kalpeshk.mandiapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "221853961952-jhq6ch9ilsvjdjd9jv5m9sgosb7siv64.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kalpeshk.mandiapp",
+            "certificate_hash": "fc9c87f972e57f816cffdc395bb583597d987b47"
+          }
+        },
+        {
+          "client_id": "221853961952-7dvt7jnlqllf90hdbvuibmheffb22mm7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "YOUR_KEY_HERE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "221853961952-7dvt7jnlqllf90hdbvuibmheffb22mm7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
